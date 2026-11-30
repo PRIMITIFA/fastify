@@ -41,7 +41,8 @@ fastify.route(options)
   [here](./Validation-and-Serialization.md) for more info.
 
   * `body`: validates the body of the request if it is a POST, PUT, PATCH,
-    TRACE, SEARCH, PROPFIND, PROPPATCH, LOCK or QUERY method.
+    DELETE, OPTIONS or QUERY method, or a method added with
+    [`addHttpMethod`](./Server.md#addHttpMethod) and `hasBody: true`.
   * `querystring` or `query`: validates the querystring. This can be a complete
     JSON Schema object, with the property `type` of `object` and `properties`
     object of parameters, or simply the values of what would be contained in the
